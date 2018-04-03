@@ -5,7 +5,7 @@
 **Getting Started**
 
 
-* [Setting up the game](https://github.com/alex-place/alex-place.github.io/wiki/Setting-up-the-game)
+* [Setting up the game](https://github.com/alex-place/alex-place.github.io/wiki/Playing-the-game)
 * [Playing the game]()
 * [Combat]()
 * [Winning the game]()
