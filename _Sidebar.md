@@ -1,9 +1,11 @@
 **Wiki**
 
-*[Home](https://github.com/alex-place/alex-place.github.io/wiki)
+* [Home](https://github.com/alex-place/alex-place.github.io/wiki)
 
 **Getting Started**
-*[Setting up the game]()
-*[Playing the game]()
-*[Combat]()
-*[Winning the game]()
+
+
+* [Setting up the game]()
+* [Playing the game]()
+* [Combat]()
+* [Winning the game]()
